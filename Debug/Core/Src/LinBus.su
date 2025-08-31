@@ -1,0 +1,2 @@
+../Core/Src/LinBus.c:4:9:pid_Calc	32	static
+../Core/Src/LinBus.c:22:9:checksum_Calc	56	dynamic
